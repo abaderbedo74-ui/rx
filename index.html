@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RX — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page" id="page">
+      <header class="nav-bar" id="navigation-bar">
+        <a href="#" class="logo-wrap rx-logo-wrap" id="logo-wrap" aria-label="RX home">
+          <img
+            src="./assets/figma/rx-logo.svg"
+            alt="RX Level"
+            class="rx-logo"
+            width="349"
+            height="48"
+          />
+        </a>
+
+        <nav class="nav-pages" id="nav-pages" aria-label="Main navigation">
+          <button type="button" class="ghost-button" id="nav-btn-home">Home</button>
+          <button type="button" class="ghost-button" id="nav-btn-courses">Courses</button>
+          <button type="button" class="ghost-button" id="nav-btn-about">About</button>
+        </nav>
+
+        <div class="nav-actions" id="nav-actions">
+          <button type="button" class="secondary-button" id="nav-btn-login">log in</button>
+          <button type="button" class="primary-button" id="nav-btn-signup">sign up</button>
+        </div>
+      </header>
+
+      <section class="section-offer" id="section-offer" aria-label="Promotion">
+        <p class="section-offer__text" id="section-offer-text">
+          New pharmacy student! Start your university journey (5 academic years) for 6,999 EGP
+        </p>
+      </section>
+
+      <section class="section-hero" id="section-hero" aria-label="Hero">
+        <div class="hero-body" id="hero-body">
+          <div class="trusted-pill" id="trusted-pill">
+            <img
+              class="trusted-pill__icon"
+              src="./assets/figma/icon-trusted.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+            <span class="trusted-pill__text">Trusted by 40,000+ university students</span>
+          </div>
+
+          <h1 class="hero-display" id="hero-display">
+            Learn <span class="hero-display__accent">smarter</span> Achieve<br />
+            more.Graduate confident.
+          </h1>
+
+          <p class="hero-subtitle" id="hero-subtitle">
+            EduTrust brings world-class academic resources, expert faculty, and a thriving student
+            community to your screen — wherever you study.
+          </p>
+
+          <div class="hero-cta" id="hero-cta">
+            <button type="button" class="primary-button primary-button--lg" id="hero-btn-browse">
+              Browse Courses
+            </button>
+            <button type="button" class="secondary-button secondary-button--lg" id="hero-btn-learn-more">
+              LeARN mORE
+            </button>
+          </div>
+
+          <div class="hero-stats" id="hero-stats">
+            <div class="hero-stat">
+              <span class="hero-stat__value">40K+</span>
+              <span class="hero-stat__label">Students enrolled</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__value">320+</span>
+              <span class="hero-stat__label">Courses available</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__value">98%</span>
+              <span class="hero-stat__label">Satisfaction rate</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-trending" id="section-trending" aria-labelledby="trending-heading">
+        <div class="section-trending__head" id="section-trending-head">
+          <div class="section-trending__intro" id="section-trending-intro">
+            <p class="eyebrow eyebrow--muted" id="trending-eyebrow">Most popular</p>
+            <h2 id="trending-heading" class="heading-1">Courses students love</h2>
+            <p class="caption-block" id="trending-caption">
+              Handpicked by our academic board — rigorous, relevant, and designed for university-level
+              mastery.
+            </p>
+          </div>
+          <div class="trending-controls" id="trending-controls">
+            <button type="button" class="ghost-button ghost-button--compact" id="trending-btn-view-all">
+              View all courses →
+            </button>
+            <div class="course-nav" id="course-nav" role="group" aria-label="Scroll courses">
+              <button
+                type="button"
+                class="course-nav__btn course-nav__btn--prev"
+                id="course-nav-prev"
+                aria-label="Previous courses"
+              >
+                <span class="course-nav__chev" aria-hidden="true">‹</span>
+              </button>
+              <button
+                type="button"
+                class="course-nav__btn course-nav__btn--next"
+                id="course-nav-next"
+                aria-label="Next courses"
+              >
+                <span class="course-nav__chev" aria-hidden="true">›</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-scroller" id="course-scroller">
+          <article class="course-card" id="course-card-1">
+            <div class="course-card__cover" role="img" aria-label=""></div>
+            <p class="course-card__tag">Mathematics</p>
+            <h3 class="course-card__title">Calculus &amp; Differential Equations for Engineers</h3>
+            <p class="course-card__meta">Prof. Khaled Mansour · Cairo University</p>
+            <div class="course-card__footer">
+              <div class="course-card__enrollment">
+                <img src="./assets/figma/icon-clock.svg" alt="" width="24" height="24" />
+                <span>2,840 students</span>
+              </div>
+              <button type="button" class="primary-button primary-button--sm">Enroll</button>
+            </div>
+          </article>
+
+          <article class="course-card" id="course-card-2">
+            <div class="course-card__cover" role="img" aria-label=""></div>
+            <p class="course-card__tag">Computer Science</p>
+            <h3 class="course-card__title">Data Structures &amp; Algorithm Design</h3>
+            <p class="course-card__meta">Dr. Sara El-Sayed · Ain Shams University</p>
+            <div class="course-card__footer">
+              <div class="course-card__enrollment">
+                <img src="./assets/figma/icon-clock.svg" alt="" width="24" height="24" />
+                <span>5,210 students</span>
+              </div>
+              <button type="button" class="primary-button primary-button--sm">Enroll</button>
+            </div>
+          </article>
+
+          <article class="course-card" id="course-card-3">
+            <div class="course-card__cover" role="img" aria-label=""></div>
+            <p class="course-card__tag">Biology</p>
+            <h3 class="course-card__title">Molecular Biology &amp; Genetics Fundamentals</h3>
+            <p class="course-card__meta">Dr. Nadia Fouad · Alexandria University</p>
+            <div class="course-card__footer">
+              <div class="course-card__enrollment">
+                <img src="./assets/figma/icon-clock.svg" alt="" width="24" height="24" />
+                <span>3,095 students</span>
+              </div>
+              <button type="button" class="primary-button primary-button--sm">Enroll</button>
+            </div>
+          </article>
+
+          <article class="course-card" id="course-card-4">
+            <div class="course-card__cover" role="img" aria-label=""></div>
+            <p class="course-card__tag">Mathematics</p>
+            <h3 class="course-card__title">Calculus &amp; Differential Equations</h3>
+            <p class="course-card__meta">Prof. Marco Wael · Asyut University</p>
+            <div class="course-card__footer">
+              <div class="course-card__enrollment">
+                <img src="./assets/figma/icon-clock.svg" alt="" width="24" height="24" />
+                <span>7,250 students</span>
+              </div>
+              <button type="button" class="primary-button primary-button--sm">Enroll</button>
+            </div>
+          </article>
+
+          <article class="course-card" id="course-card-5">
+            <div class="course-card__cover" role="img" aria-label=""></div>
+            <p class="course-card__tag">Mathematics</p>
+            <h3 class="course-card__title">Equations for Engineers</h3>
+            <p class="course-card__meta">Prof. Mansour · Alex. University</p>
+            <div class="course-card__footer">
+              <div class="course-card__enrollment">
+                <img src="./assets/figma/icon-clock.svg" alt="" width="24" height="24" />
+                <span>10,560 students</span>
+              </div>
+              <button type="button" class="primary-button primary-button--sm">Enroll</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-why" id="section-why" aria-labelledby="why-heading">
+        <div class="section-why__head" id="section-why-head">
+          <p class="eyebrow eyebrow--muted" id="why-eyebrow">Why RX ?</p>
+          <h2 id="why-heading" class="heading-1">Built for serious students</h2>
+          <p class="caption-block caption-block--narrow" id="why-caption">
+            Everything we build is designed around one goal — helping university students learn deeply
+            and graduate with confidence.
+          </p>
+        </div>
+
+        <div class="feature-grid" id="feature-grid">
+          <article class="feature-card" id="feature-card-faculty">
+            <img class="feature-card__icon" src="./assets/figma/feature-icon-1.svg" alt="" width="68" height="68" />
+            <div class="feature-card__text">
+              <h3 class="feature-card__title">Expert faculty</h3>
+              <p class="feature-card__desc">
+                Every course is taught by verified university professors and academic professionals with
+                real research backgrounds.
+              </p>
+            </div>
+          </article>
+          <article class="feature-card" id="feature-card-flexible">
+            <img class="feature-card__icon" src="./assets/figma/feature-icon-2.svg" alt="" width="68" height="68" />
+            <div class="feature-card__text">
+              <h3 class="feature-card__title">Flexible learning</h3>
+              <p class="feature-card__desc">
+                Study at your own pace. All lectures, notes, and resources are available on-demand —
+                no fixed timetables.
+              </p>
+            </div>
+          </article>
+          <article class="feature-card" id="feature-card-credentials">
+            <img class="feature-card__icon" src="./assets/figma/feature-icon-3.svg" alt="" width="68" height="68" />
+            <div class="feature-card__text">
+              <h3 class="feature-card__title">Certified credentials</h3>
+              <p class="feature-card__desc">
+                Earn verifiable certificates recognised by leading universities and employers across
+                Egypt and the region.
+              </p>
+            </div>
+          </article>
+          <article class="feature-card" id="feature-card-support">
+            <img class="feature-card__icon" src="./assets/figma/feature-icon-4.svg" alt="" width="68" height="68" />
+            <div class="feature-card__text">
+              <h3 class="feature-card__title">Student support</h3>
+              <p class="feature-card__desc">
+                Get help when you need it — live office hours, discussion boards, and a dedicated
+                academic advisor per faculty.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-about" id="section-about" aria-labelledby="about-heading">
+        <div class="section-about__top" id="section-about-top">
+          <div class="section-about__intro" id="section-about-intro">
+            <p class="eyebrow eyebrow--muted">About us</p>
+            <h2 id="about-heading" class="heading-1">A platform built on academic trust</h2>
+            <button type="button" class="primary-button primary-button--lg" id="about-btn-story">
+              our full story
+            </button>
+          </div>
+          <div class="section-about__copy" id="section-about-copy">
+            <p>
+              RX was founded in 2025 by a group of Egyptian academics who believed that every university
+              student deserves access to high-quality learning resources — regardless of institution,
+              location, or income.<br /><br />
+              We partner directly with universities to ensure our content is curriculum-aligned,
+              peer-reviewed, and held to the highest academic standards. We are not a content marketplace
+              — every instructor is vetted, every course approved.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-stats" id="about-stats">
+          <article class="about-stat-card" id="about-stat-founded">
+            <div class="about-stat-card__inner">
+              <span class="about-stat-card__value">2025</span>
+              <span class="about-stat-card__label">Year founded</span>
+            </div>
+          </article>
+          <article class="about-stat-card" id="about-stat-graduates">
+            <div class="about-stat-card__inner">
+              <span class="about-stat-card__value">40K+</span>
+              <span class="about-stat-card__label">Graduates</span>
+            </div>
+          </article>
+          <article class="about-stat-card" id="about-stat-satisfaction">
+            <div class="about-stat-card__inner">
+              <span class="about-stat-card__value">98%</span>
+              <span class="about-stat-card__label">Satisfaction</span>
+            </div>
+          </article>
+          <article class="about-stat-card" id="about-stat-partners">
+            <div class="about-stat-card__inner">
+              <span class="about-stat-card__value">27</span>
+              <span class="about-stat-card__label">Partner universities</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer" id="site-footer">
+        <div class="site-footer__brand" id="footer-brand">
+          <img
+            class="site-footer__logo"
+            src="./assets/figma/footer-logo.svg"
+            alt="RX Level"
+            width="349"
+            height="48"
+          />
+          <p class="site-footer__tagline" id="footer-tagline">
+            Empowering university students across Egypt and the Arab world with world-class academic
+            resources and a community built on trust.
+          </p>
+        </div>
+
+        <div class="site-footer__col" id="footer-platform">
+          <h3 class="site-footer__heading" id="footer-heading-platform">Platform</h3>
+          <a href="#">Browse Courses</a>
+          <a href="#">Study Dashboard</a>
+          <a href="#">Certificates</a>
+          <a href="#">For Universities</a>
+        </div>
+
+        <div class="site-footer__col" id="footer-company">
+          <h3 class="site-footer__heading" id="footer-heading-company">Company</h3>
+          <a href="#">About Us</a>
+          <a href="#">Community</a>
+          <a href="#">Certificates</a>
+          <a href="#">For Universities</a>
+        </div>
+      </footer>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
